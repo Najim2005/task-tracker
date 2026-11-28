@@ -1,0 +1,97 @@
+body {
+  background: white;
+  font-family: Arial, sans-serif;
+}
+.container {
+  width: 550px;
+  margin: 60px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+}
+h1 {
+  color: blueviolet;
+  margin-bottom: 5px;
+}
+.subtitle {
+  color: gray;
+}
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+.stats h2 {
+  color: blueviolet;
+}
+.stats p {
+  color: gray;
+  font-size: 14px;
+}
+.add-section {
+  display: flex;
+  gap: 10px;
+}
+.add-section input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid whitesmoke;
+  border-radius: 6px;
+}
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: blueviolet;
+  color: white;
+}
+.filters {
+  display: flex;
+  gap: 10px;
+  margin: 25px 0;
+}
+.filters button {
+  background: whitesmoke;
+  color: #444;
+}
+.filters .active {
+  background: blueviolet;
+  color: white;
+}
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5px;
+  border-bottom: 1px solid whitesmoke;
+  gap: 10px;
+}
+.task label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow-wrap: anywhere;
+}
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+.delete {
+  background: orangered;
+}
+.empty {
+  text-align: center;
+  color: gray;
+  padding: 20px;
+}
+@media (max-width: 650px) {
+  .container {
+    width: auto;
+    margin: 20px;
+  }
+}
